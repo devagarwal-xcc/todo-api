@@ -33,12 +33,14 @@ def complete_todo(todo_id: int) -> dict | None:
 
 def delete_todo(todo_id: int) -> bool:
     index = next((i for i, t in enumerate(_todos) if t["id"] == todo_id), -1)
+    if index == -1:
+        return False
     _todos.pop(index)
     return True
 
 
 def pending_count() -> int:
-    return len([t for t in _todos if t["done"]])
+    return len([t for t in _todos if not t["done"]])
 
 
 def reset() -> None:

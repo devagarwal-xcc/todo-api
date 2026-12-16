@@ -30,7 +30,9 @@ def complete(todo_id: int):
 
 @app.delete("/todos/{todo_id}")
 def delete(todo_id: int):
-    return {"ok": todo.delete_todo(todo_id)}
+    if not todo.delete_todo(todo_id):
+        raise HTTPException(status_code=404, detail="Todo not found")
+    return {"ok": True}
 
 
 @app.get("/stats")
