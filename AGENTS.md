@@ -20,3 +20,4 @@ Tiny in-memory Todo REST API built with FastAPI (Python 3.10+).
 - Use type hints on every function.
 - Do not add packages to `requirements.txt` without asking first.
 - Every bug fix must come with a test in `tests/` that would have caught it.
+- Reply in English or Roman Hinglish only. Never use Devanagari script.~

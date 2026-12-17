@@ -8,9 +8,22 @@
     { "action": "shell", "resource": "pytest *",     "effect": "allow" },
     { "action": "shell", "resource": "git status *", "effect": "allow" },
     { "action": "shell", "resource": "git diff *",   "effect": "allow" },
-    { "action": "shell", "resource": "git push *",   "effect": "deny"  },
+    { "action": "shell", "resource": "git push *",   "effect": "ask"  },
     { "action": "shell", "resource": "rm -rf *",     "effect": "deny"  },
     { "action": "edit",  "resource": "requirements.txt", "effect": "ask" },
-    { "action": "edit",  "resource": ".venv/*",          "effect": "deny" }
-  ]
+    { "action": "edit",  "resource": ".venv/*",          "effect": "deny" },
+    { "action": "shell", "resource": "git add *",    "effect": "allow" },
+    { "action": "shell", "resource": "git commit *", "effect": "allow" },
+    { "action": "shell", "resource": "git log *",    "effect": "allow" },
+    { "action": "context7_*", "resource": "*", "effect": "allow" },
+    { "action": "skill", "resource": "*", "effect": "ask" }
+  ],
+  "mcp": {
+    "servers": {
+      "context7": {
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp"
+      }
+    }
+  }
 }
