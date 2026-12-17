@@ -21,3 +21,4 @@ Tiny in-memory Todo REST API built with FastAPI (Python 3.10+).
 - Do not add packages to `requirements.txt` without asking first.
 - Every bug fix must come with a test in `tests/` that would have caught it.
 - Reply in English or Roman Hinglish only. Never use Devanagari script.~
+- Always commit with local git (git add / git commit). Use the GitHub MCP only for issues and pull requests, never to write files directly on GitHub.
